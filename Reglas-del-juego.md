@@ -2,7 +2,7 @@
 
 Elija 2 personajes para que compitan entre ellos. Cada uno tendrá 3 ataques que irán
 debilitando al oponente. Al final de dichas rondas el que mejor salud tenga será
-declarado ganador. ( puede haber empate)
+declarado ganador. ( Puede haber empate)
 
 ## La forma de valorar la efectividad del ataque es la siguiente:
 ### Valores de Ataque
@@ -16,8 +16,8 @@ Disparo. (VA)
 que defiende (PDEF)
 ### Resultado del enfrentamiento
 * **Máximo daño provocable** : 10000 (MDP)
-* **Daño provocado** : Valor de Ataque*Efectividad de Disparo - Poder de Defensa
-todo eso dividido por el máximo daño provocado (50000) y a todo eso lo
+* **Daño provocado** : Valor de Ataque - Poder de Defensa
+todo eso dividido por el máximo daño provocado (10000) y a todo eso lo
 multiplico por 100 → ((VA-PDEF)/MDP)*100
 * **Actualizar salud del personaje:** que se defiende Restándole a Salud el Daño
 provocado.
